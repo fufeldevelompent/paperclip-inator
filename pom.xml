@@ -1,0 +1,9 @@
+<project>
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>com.doof.inator</groupId>
+  <artifactId>paperclip-inator</artifactId>
+  <version>1.0</version>
+  <build><plugins><plugin>
+    <artifactId>maven-jar-plugin</artifactId>
+  </plugin></plugins></build>
+</project>
